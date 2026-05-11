@@ -3,7 +3,7 @@
 ## PROJECT OVERVIEW:
 This project performs a full **Exploratory Data Analysis (EDA)** on the New York City Airbnb dataset. The goal is to uncover meaningful patterns and insights about Airbnb listings across New York's five boroughs — Manhattan, Brooklyn, Queens, the Bronx, and Staten Island — using Python's data analysis and visualization libraries.
 ![NYC Airbnb EDA](./NEW-YORK-AIRBNB.png)
-----
+---
 
 ## OBJECTIVES:
 - Understand the structure and quality of the dataset
@@ -169,6 +169,7 @@ jupyter notebook NEW YORK AIRBNB EDA.ipynb
 For any queries, feel free to reach out at:
 
 GitHub: https://github.com/huzaifawaheed10/NEW-YORK-AIRBNB-EDA
+
 LinkedIn:www.linkedin.com/in/malak-huzaifa-waheed-5654a2384
 
 ---
